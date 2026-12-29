@@ -12,8 +12,7 @@ class MainActivity : Activity() {
         super.onCreate(savedInstanceState)
         window.statusBarColor = Color.rgb(12, 12, 15)
         window.navigationBarColor = Color.rgb(12, 12, 15)
-        val web = WebView(this)
-         setContentView(webView)
+        val web = WebView(this)setContentView(web)
         web.webViewClient = WebViewClient()
         web.settings.javaScriptEnabled = true
         web.settings.domStorageEnabled = true
